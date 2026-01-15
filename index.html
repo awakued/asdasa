@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خططنا للمستقبل 💕</title>
+    <meta name="description" content="مكان خاص لكتابة خططنا وأحلامنا للمستقبل">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="main-title">
+                <span class="heart">💕</span>
+                خططنا للمستقبل
+                <span class="heart">💕</span>
+            </h1>
+            <p class="subtitle">مكان خاص لأحلامنا وخططنا معاً</p>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="navigation">
+            <button class="nav-btn active" data-page="shared" id="btn-shared">
+                <span class="icon">👫</span>
+                صفحتنا معاً
+            </button>
+            <button class="nav-btn" data-page="yours" id="btn-yours">
+                <span class="icon">💙</span>
+                صفحتك
+            </button>
+            <button class="nav-btn" data-page="koky" id="btn-koky">
+                <span class="icon">💖</span>
+                صفحة كوكي
+            </button>
+        </nav>
+
+        <!-- Pages -->
+        <div class="pages-container">
+            <!-- Shared Page -->
+            <div class="page active" id="page-shared">
+                <div class="page-header">
+                    <h2 class="page-title">صفحتنا معاً 👫</h2>
+                    <p class="page-description">اكتبوا هنا كل الخطط والأحلام اللي عايزين تعملوها مع بعض</p>
+                </div>
+                <div class="editor-container">
+                    <textarea class="note-editor" id="editor-shared" placeholder="ابدأوا الكتابة هنا... ✨"
+                        spellcheck="false"></textarea>
+                    <div class="editor-footer">
+                        <span class="char-count" id="count-shared">0 حرف</span>
+                        <span class="save-status" id="status-shared">تم الحفظ ✓</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Your Page -->
+            <div class="page" id="page-yours">
+                <div class="page-header">
+                    <h2 class="page-title">صفحتك الخاصة 💙</h2>
+                    <p class="page-description">اكتب هنا أفكارك وخططك الشخصية</p>
+                </div>
+                <div class="editor-container">
+                    <textarea class="note-editor" id="editor-yours" placeholder="ابدأ الكتابة هنا... ✨"
+                        spellcheck="false"></textarea>
+                    <div class="editor-footer">
+                        <span class="char-count" id="count-yours">0 حرف</span>
+                        <span class="save-status" id="status-yours">تم الحفظ ✓</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Koky's Page -->
+            <div class="page" id="page-koky">
+                <div class="page-header">
+                    <h2 class="page-title">صفحة كوكي الخاصة 💖</h2>
+                    <p class="page-description">اكتبي هنا أفكارك وخططك الشخصية</p>
+                </div>
+                <div class="editor-container">
+                    <textarea class="note-editor" id="editor-koky" placeholder="ابدأي الكتابة هنا... ✨"
+                        spellcheck="false"></textarea>
+                    <div class="editor-footer">
+                        <span class="char-count" id="count-koky">0 حرف</span>
+                        <span class="save-status" id="status-koky">تم الحفظ ✓</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>صُنع بكل حب 💝</p>
+        </footer>
+    </div>
+
+    <script src="https://unpkg.com/@supabase/supabase-js@2"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
